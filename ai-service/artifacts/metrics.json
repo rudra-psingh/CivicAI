@@ -1,0 +1,33 @@
+{
+  "modelVersion": "sklearn-tfidf-logreg-v1.0",
+  "trainedAt": "2026-11-30T15:05:11.367872+00:00",
+  "datasetSamples": 164,
+  "cvFolds": 5,
+  "categoryClassifier": {
+    "algorithm": "TF-IDF (1,2-gram) + LogisticRegression",
+    "cvAccuracy": 0.9146,
+    "cvMacroF1": 0.9197,
+    "perClassF1": {
+      "Drainage": 0.898,
+      "Garbage": 0.963,
+      "Public Infrastructure": 0.9032,
+      "Road Damage": 0.8182,
+      "Streetlight": 0.9362,
+      "Water Leakage": 1.0
+    }
+  },
+  "priorityClassifier": {
+    "algorithm": "TF-IDF (1,2-gram) + LogisticRegression + Severity Rules",
+    "cvAccuracy": 0.5915,
+    "cvMacroF1": 0.5623
+  },
+  "classDistribution": {
+    "Road Damage": 32,
+    "Garbage": 28,
+    "Water Leakage": 25,
+    "Streetlight": 25,
+    "Drainage": 25,
+    "Public Infrastructure": 29
+  },
+  "vocabularySize": 2742
+}
